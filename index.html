@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OS Teaching Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dark">
+
+    <header>
+       <nav>
+            <div>
+                <h2><span class="span">OS</span><em>Academy</em></h2>
+            </div>
+
+            <div class="nav-items">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Quiz</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-reg">
+                <button class="btn">Login</button>
+                <button class="btn">Register</button>
+            </div>
+       </nav>
+    </header>
+
+    <hr>
+<!-- end header -->
+
+    <section>
+       
+        <div class="container">
+
+            <div class="full">        
+                <h5 class="text-white h5"> FULL-STACK CORE NODE DEPLOYMENT</h5>
+            </div>
+
+            <div class="Design">
+                <h1>Design & Implementation of <span class="operating">Operating Systems.</span></h1>
+
+                <p>
+                    An advanced instructional engineering prototype mapping kernel execution matrices, process pipelines, memory offsets, and
+                    virtual paging models safely inside an interactive sandbox environment.
+                </p>
+            </div>
+
+        </div>
+            
+        <div class="side-div">
+            <div class="side-main">
+                    <div class="color-divs">
+                            <div class="red"></div>
+                            <div class="yellow"></div>
+                            <div class="green"></div>
+                    </div>
+                        
+                    <div class="first-p">
+                            <p>virtual_memory_manager.sys</p>
+                    </div>
+            </div>
+            
+            
+            <hr>
+
+            <div class="second-p">
+                <p>
+                    //   Paging translation mechanism 
+                    #define PAGE_SIZE 4096
+                    <br><br>
+                    unsigned long translate_logical_to_physical(unsigned long logical_addr) {
+                        unsigned long page_number = logical_addr / PAGE_SIZE;
+                        unsigned long offset = logical_addr % PAGE_SIZE;
+                        <br><br>
+                        unsigned long frame_number = read_page_table_registry(page_number);
+                        return (frame_number * PAGE_SIZE) + offset;
+                        <br><br>
+                    }
+                </p>
+                 
+            </div>
+            
+        </div>
+
+        
+    </section>
+
+    <section class="button">
+        <div class="div-btn">
+            <button type="button" class="btn">Launch Kernel Simulator</button>
+            <button type="button" class="btn">Take Quiz</button>
+        </div>
+
+    </section>
+
+    <hr class="hr">
+    
+    <section>
+        <div class="mulit-container">
+            <div class="multi-queue">
+                <h1>1. Multi-Queue CPU Task Scheduler Visualizer</h1>
+                <p>Simulate Context Switching and Process Control Block (PCB) state transitions dynamically.</p>
+            </div>
+            <div class="M-btn">
+                <button type="button">Trigger CPU Execution cycle</button>
+            </div>
+
+             <hr>
+             <div class="sub-container">
+                <div class="hardware">
+                    <p class="hard-p">Hardware Control Unit</p>
+                        <div class="active">
+                            <p>Active Process Context Registry</p>
+                            <h2 class="h2-hard">None</h2>
+                        </div>
+
+                        <div class="cont-sub">
+                             <div class="a-sub">
+                                <p>Scheduling Profile:</p>
+                                <p>Time Quantum:</p>
+                                <p>CPU Registry State:</p>
+                            </div>
+                            <div class="b-sub">
+                                <p>Round Robin</p>
+                                <p>4ms Slice</p>
+                                <p class="readdy">READY</p>
+                            </div> 
+                        </div>
+                </div>
+                
+                <div class="process">
+                    <div class="pro1">
+                        <p class="pro-c">Process 1 [PID: 4012] - Priority High</p>
+                        <p class="zero">0%</p>
+                    </div>
+                    <div class="pid-bar"></div>
+
+
+                    <div class="pro2">
+                        <p class="pro-p">Process 2 [PID: 8921] - Priority Standard</p>
+                        <p class="zero2">0%</p>
+                    </div> 
+                    <div class="p-bar"></div>
+                    
+                </div>
+             </div>
+        </div>
+       
+    </section>
+
+
+    <section class="fourth-section">
+        <div class="course">
+            <h1 class="h1-course">Course Theoretical Blueprints</h1>
+            <p>Explore modular structured course guides diving directly into advanced architectural concepts.</p>
+        </div>
+
+
+        <div class="card">
+            <h1>Module 01: Core Kernel Architecture & Traps</h1>
+        </div>
+
+         <div class="card">
+            <h1 class="h1">Module 02: Mutual Exclusion, Semaphores & Concurrency</h1>
+        </div>
+    </section>
+
+
+    <section class="interact-container">
+
+        <div class="interactive-container">
+            <h2>Interactive Assessment Suite</h2>
+            <p>Complete this module examination. Your score will be transmitted and logged inside our file-based database architecture.</p>
+
+
+            <div class="student-con">
+                <p>Student Name Input</p>
+                <input type="text" name="" placeholder="Enter name to save profile">
+                <hr>
+
+                <h4>Question: Which state transition is invalid within the classic Operating System Process Model?</h4>
+                
+                <div class="dot">
+                    <input type="radio" name="gender">
+                    <p>Running state directly to Ready state.</p>
+                </div>
+                <div class="dot">
+                    <input type="radio" name="gender">
+                    <p>Blocked/Waiting state directly to Running state</p>
+                </div>
+            </div>
+
+             <div class="btn" type="button">
+                    <h5>Submit Score Metric to System DB</h5>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+</body>
+</html>
